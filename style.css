@@ -1,0 +1,109 @@
+  .all{
+        border: solid 4px;
+        height: 500px;
+        width: 920px;
+        position: relative;
+        top: 180px
+       }
+       .nav{
+        background-color: rgb(75, 52, 52);
+       }
+       .nav a{
+        color: white;
+        margin-left: 15px;
+       }
+       .img1{
+        margin-left: 15px;
+        position: relative;
+        top: 4px;
+       }
+      .inline-block{
+        display: inline-block;
+      }
+      .inline-block#allBreking{
+        position: relative;
+        top: 60px;
+        left: 10px;
+      }
+      .inline-block#arrow{
+        position: relative;
+        top: 60px;
+        left: 5px;
+      }
+       #breiking{
+        font-size: 30px;
+        background-color: red;
+        color: white;
+        position: relative;
+        top: 7px;
+        left: 800px;
+       }
+         .inline-block#line{
+        position: relative;
+        top: 68px;
+        right: 70px;
+      }
+      #logo{
+        position: relative;
+        left: 805px;
+        top: 11px;
+      }
+      #div1{
+        position: relative;
+        top: 10px;
+        background-color: rgb(205, 230, 231);
+        margin: 0px;
+      }
+    .inline-block#id{
+        border-left: solid 1px;
+        margin: 0%;
+        padding: 0 19px;
+        padding-left: 22px;
+    }
+     .date{
+        background-color: red;
+        color: white;
+        position: relative;
+        top: 15px;
+        left: 79px;
+     }
+     .img2{
+        position: relative;
+        left: 75px;
+     }
+     .img3{
+        position: absolute;
+        right: 860px;
+        top: 210px;
+     }
+     .subject{
+        position: relative;
+        left: 800px;
+        background-color: red;
+        color: white;
+     }
+     .title{
+        position: relative;
+        left: 460px;
+        background-color: black;
+        color: white;
+        font-size: 240%;
+     }
+     .body{
+        position: relative;
+        left: 500px;
+        font-size: 120%;
+        bottom: 20px;
+     }
+     .man{
+        position: relative;
+        left: 820px;
+        color: silver;
+        font-size: 80%;
+        bottom: 0px;
+     }
+     .img4{
+        position: relative;
+        bottom: 267px;
+        
+     }
